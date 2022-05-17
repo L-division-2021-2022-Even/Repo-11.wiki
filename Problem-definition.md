@@ -20,3 +20,6 @@
 |18|What should be the dimension of the object?|2ft*2ft*2ft|objective|
 |19|How many slave robots do you require?|2 or more|Constraint|
 |20|what is the cost of project?|budget should be as low as possible|Constraint|
+
+## Problem definition
+Design a distant gesture controlled master and two slave bots of dimension 2ft*2ft*2ft which is durable and portable uses elecricity and UPS making sure it is recyclabele and which can be repaired by anyone. The productivity of the bot should be around 100 bags per hour, should make sound after packing one bag. The product should be made in sucuh a way that it can be upgraded in mere future and embedded with anti-theft mechanism.
