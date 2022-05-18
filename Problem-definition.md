@@ -1,25 +1,28 @@
 |Sl.no|Questions|Answers|Objective/Constraint/Function|
 |-----|---------|-------|-----------------------------|
-|1|Why do you think the distant gestured robotic system is required?|objective|
-|2|What is need for these robots?|These help in the mass production|objective|
-|3|What should be the colour of the model?|Multi Colour|objective|
-|4|Product should be automatic or manaul?|BOTH|Function|
-|5|Portability of the product?|portable|objective|
-|6|Should it run on UPS or Electricity?|BOTH|objective|
-|7|Durability of the product|It should be durable|objective|
-|8|weight of the product?|around 1kg|Constraint|
-|9|Should it make sound after zipping|yes|Function|
-|10|What should be the length of air zipper that the machine packs|around 15 to 20 cms|Constraint|
-|11|what should be the quality of the product?|it shoul be of good quality|objective|
-|12|Do u want the machine to make sound when any defective air zipper comes?|yes|Function|
-|13|Do you want anti-theft mechanism?|Yes|Function|
-|14|Productivity of the product?|100 bags a hour|Constraint|
-|15|Should the product be recyclable?|Yes|objective|
-|16|In case of any damage,only authorised people are permitted to repair?|NO,any person can repair it provided he has the knowledge|objective|
-|17|Can the product be upgraded in the mere future?|Yes|objective|
-|18|What should be the dimension of the object?|2ft*2ft*2ft|objective|
-|19|How many slave robots do you require?|2 or more|Constraint|
-|20|what is the cost of project?|budget should be as low as possible|Constraint|
+|1|What is the need of the product in the market?|it helps in the mass production process|objective|
+|2|what should it run on?|majourly on electricity and also battery backup provided|objective|
+|3|what kind of zippers are you interested in ?|all kinda zippers like plastic air zippers and steel zippers to|objective|
+|4|what should be the area of reach ?|around 50-200 cm|costraint|
+|5|what should be the effective size of the product|2ft*2ft*2ft|constraint|
+|6|should the product be portable?|it is good if the product is portable|objective|
+|7|how many prototypes do you required or the no of slave bots?|2 or more|constraint|
+|8|Should it be equipped with anti-theft mechaism?|yes|objective|
+|9|in mere future will we able to ugrade the product?|yes ,ofc|objective|
+|10|who can repair the machine if it is damaged?|any person with the knowledge|objective|
+|11|should tht be software or remote controlled?|yes|function|
+|12|should it do beep sound after|yes|Function|
+|13|efficiency?|efficiency should be around 75-80%|constraint|
+|14|productivity?|around 100 bags per hour|Constraint|
+|15|connection betwee master and slave |bluetooth or wifi|function|
+|16|how many slave bots should the master bot enslave?|around 1000-2000|constraint|
+|17|what should the budget of producing one slave bot |keep the budget as low as possible|constraint|
+|18|what should be the interface of master bot?digital or aalouge?|keep it digital|objective|
+|19|should the product be password proteted?|yes ofcourse|objective|
+|20|what should the bot do when it sees defective piece|it can ofcourse beep|function|
+|21|should the bot have auto turn off option?|yes sure tht would do better|function|
+|22|should the adaptation of different type zipper material be manaul ?|yes keep tht manaul|objective|
+|23|will the developers be allowed to do research in the on this typo?|yes sure|objective|
 
 ## Problem definition
 Design a distant gesture controlled master and two slave bots of dimension 2ft*2ft*2ft which is durable and portable uses elecricity and UPS making sure it is recyclabele and which can be repaired by anyone. The productivity of the bot should be around 100 bags per hour, should make sound after packing one bag. The product should be made in sucuh a way that it can be upgraded in mere future and embedded with anti-theft mechanism.
