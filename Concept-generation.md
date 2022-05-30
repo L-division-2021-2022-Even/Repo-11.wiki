@@ -1,1 +1,0 @@
-# Establishing the functions
