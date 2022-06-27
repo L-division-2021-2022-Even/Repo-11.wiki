@@ -18,6 +18,8 @@ Sensing unit
 # 6.2 Circuit diagram
 ### circuit diagram for transport unit
 ![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
+### circuit diagram of sensing unit
+![image](https://user-images.githubusercontent.com/105217864/176002685-dba701d7-639a-4640-81e3-e28a0cee76ff.png)
 
 # 6.3 Flow chart
 # 6.4 Bill Of Materials
