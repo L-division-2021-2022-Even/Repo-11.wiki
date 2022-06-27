@@ -26,3 +26,16 @@ Sensing unit
 
 # 6.3 Flow chart
 # 6.4 Bill Of Materials
+Bill of materials of transport unit
+|SL no|Component name|Quantity|Rate|
+|-----|--------------|--------|----|
+|1|pipes(4 inches in length)|2||
+|2|ball bearing (22mm diameter)|3||
+|3|wood plank(13 inchesin length)|2||
+|4|flat conveyer belt|1||
+|5|12V DC Motor|1||
+|6|Nut and bolt(1 inch)|3||
+|7|Wood screws(1.5 inch)|4||
+|8|wood screw(0.5 inch)|1||
+|9|shaft coupling|1||
+|10|motor mounting bracket|1||
