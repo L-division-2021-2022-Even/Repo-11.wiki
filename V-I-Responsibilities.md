@@ -10,7 +10,8 @@ Transport unit
 ![image](https://user-images.githubusercontent.com/105125087/175995162-6ff0196a-64f6-4daa-a7f9-8be06015aa61.png)
 Sensing unit
 
-![Screenshot (49)](https://user-images.githubusercontent.com/105217864/176002958-f6304e48-3ec2-464f-ad54-1ad38c88ea30.png)
+![Screenshot (48)](https://user-images.githubusercontent.com/105217864/176003130-8fabd5ce-c62f-4da7-89a6-e5620df4fffa.png)
+
 
 
 
@@ -20,7 +21,8 @@ Sensing unit
 ### circuit diagram for transport unit
 ![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
 ### circuit diagram of sensing unit
-![image](https://user-images.githubusercontent.com/105217864/176002685-dba701d7-639a-4640-81e3-e28a0cee76ff.png)
+![Screenshot (49)](https://user-images.githubusercontent.com/105217864/176003105-054846c0-7f52-43c9-8181-7db09d3048f2.png)
+
 
 # 6.3 Flow chart
 # 6.4 Bill Of Materials
