@@ -43,3 +43,11 @@ Bill of materials of transport unit
 |12|Diode|1||
 |13|Resistor(200 ohm)|1||
 |14|Pnp Transistor|1||
+Bill of materials for sensing unit
+|sl.no|component name|quantity|cost|
+|-----|--------------|--------|----|
+|1|Acrylic sheet 5*2*0.2(inch)|1||
+|2|acrylic sheet 1*2*4(inch)|2||
+|3|nut and bolt 1 inch|4||
+|4|photo electric sensor|1||
+|5|Aurdino mega2560|1||
