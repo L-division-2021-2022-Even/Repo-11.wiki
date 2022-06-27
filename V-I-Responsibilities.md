@@ -43,6 +43,7 @@ Bill of materials of transport unit
 |12|Diode|1||
 |13|Resistor(200 ohm)|1||
 |14|Pnp Transistor|1||
+
 Bill of materials for sensing unit
 |sl.no|component name|quantity|cost|
 |-----|--------------|--------|----|
