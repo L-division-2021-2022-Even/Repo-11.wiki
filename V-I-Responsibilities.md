@@ -39,3 +39,7 @@ Bill of materials of transport unit
 |8|wood screw(0.5 inch)|1||
 |9|shaft coupling|1||
 |10|motor mounting bracket|1||
+|11|Arduino mega 2560|1||
+|12|Diode|1||
+|13|Resistor(200 ohm)|1||
+|14|Pnp Transistor|1||
