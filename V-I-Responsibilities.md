@@ -64,3 +64,14 @@ Step 2:belt will be in the running mode itself so it transports
 Step 3:stop
 After : The work of sensing and execution unit starts
 
+
+For Sensing Unit
+Before :work of transport unit
+Algorithm:
+Step 1:Start
+Step 2: Colour sense the objects
+Step 3:Send message or command to the execution unit about the color of the material
+Step 4:wait for the next thing to come inn
+Step 5:stop
+After:the work of execution unit starts
+
