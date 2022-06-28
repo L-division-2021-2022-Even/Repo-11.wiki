@@ -58,6 +58,10 @@ Bill of materials for sensing unit
 |4|photo electric sensor|1||
 |5|Aurdino mega2560|1||
 
+Bill of materials for holding component unit
+|si.no|component name|quantity|cost|
+|-----|--------------|--------|----|
+|1| stepper motor 1 |160||
 
 
 ### Algorithms
