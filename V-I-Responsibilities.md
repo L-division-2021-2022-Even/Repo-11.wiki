@@ -52,3 +52,15 @@ Bill of materials for sensing unit
 |3|nut and bolt 1 inch|4||
 |4|photo electric sensor|1||
 |5|Aurdino mega2560|1||
+
+
+
+### Algorithms
+For transport unit
+Before: Object comes n falls on the belt
+Algorithm:
+Step 1:Start 
+Step 2:belt will be in the running mode itself so it transports
+Step 3:stop
+After : The work of sensing and execution unit starts
+
