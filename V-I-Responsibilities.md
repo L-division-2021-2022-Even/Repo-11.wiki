@@ -11,6 +11,9 @@ Transport unit
 Sensing unit
 
 ![Screenshot (48)](https://user-images.githubusercontent.com/105217864/176003130-8fabd5ce-c62f-4da7-89a6-e5620df4fffa.png)
+component holding unit
+![funnel screenshot](https://user-images.githubusercontent.com/105096736/176247399-a46645d4-8860-453d-819c-e89136618b0a.png)
+
 
 
 
