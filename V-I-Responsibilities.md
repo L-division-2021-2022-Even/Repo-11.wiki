@@ -75,3 +75,9 @@ Step 4:wait for the next thing to come inn
 Step 5:stop
 After:the work of execution unit starts
 
+
+
+#6.5 circuit diagram of whole model
+![Screenshot (51)](https://user-images.githubusercontent.com/105217864/176245609-cfa85f6c-b7c8-46c0-910e-89333671e735.png)
+
+
