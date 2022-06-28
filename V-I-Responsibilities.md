@@ -25,6 +25,8 @@ component holding unit
 ![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
 ### circuit diagram of sensing unit
 ![Screenshot (49)](https://user-images.githubusercontent.com/105217864/176003105-054846c0-7f52-43c9-8181-7db09d3048f2.png)
+##circuit diagram of holding unit of opener unit
+![circuit of stepper motor](https://user-images.githubusercontent.com/105096736/176248056-3a2fe609-0247-46e6-b9bd-ff81102f51e3.png)
 
 
 # 6.3 Flow chart
