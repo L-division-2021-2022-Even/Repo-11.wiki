@@ -1,9 +1,9 @@
 |Subsystem|Responsibilities|
 |---------|----------------|
-|Component holding unit|Nikita|
+|Component holding unit|Nikita T patil|
 |Transport unit|Shreyas Airani|
 |Sensing unit|Amogh R M|
-|Indication unit|Mamata|
+|Indication unit|Mamatha B R|
 
 # 6.1 3D Modelling
 Transport unit 
