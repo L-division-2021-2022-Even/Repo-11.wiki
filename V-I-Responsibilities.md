@@ -31,7 +31,7 @@ Final design
 ![Screenshot (49)](https://user-images.githubusercontent.com/105217864/176003105-054846c0-7f52-43c9-8181-7db09d3048f2.png)
 ##circuit diagram of holding unit of opener unit
 ![circuit of stepper motor](https://user-images.githubusercontent.com/105096736/176248056-3a2fe609-0247-46e6-b9bd-ff81102f51e3.png)
-# circuit diagram of indication unit 
+**###  circuit diagram of indication unit **
 ##turning on of led lights
 ![led lights blinking using push button cir screenshot](https://user-images.githubusercontent.com/105236397/176367120-c0bfbd81-db3c-4734-bbbf-cbf46bc79f3b.png)
 ##movement of servomotor with potentiometer
