@@ -30,7 +30,8 @@ Final design
 ### circuit diagram for transport unit
 ![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
 ### circuit diagram of sensing unit
-![image](https://user-images.githubusercontent.com/105217864/176735782-15028069-bab4-4657-a594-eed23f05ebd4.png)
+![Screenshot (52)](https://user-images.githubusercontent.com/105217864/176735973-1a3f8d55-e352-4750-889e-56e8907c2ba1.png)
+
 
 ##circuit diagram of holding unit of opener unit
 ![circuit of stepper motor](https://user-images.githubusercontent.com/105096736/176248056-3a2fe609-0247-46e6-b9bd-ff81102f51e3.png)
