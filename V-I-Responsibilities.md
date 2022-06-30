@@ -43,6 +43,9 @@ Final design
 
 
 # 6.3 Flow chart
+### Flow chart for transport unit 
+![image](https://user-images.githubusercontent.com/105125087/176746744-2d72510c-81fd-4c11-a362-9165ab78bdb8.png)
+
 # 6.4 Bill Of Materials
 Bill of materials of transport unit
 |SL no|Component name|Quantity|Rate|
@@ -99,7 +102,7 @@ After:the work of execution unit starts
 
 
 
-#6.5 circuit diagram of whole model
+### 6.5 circuit diagram of whole model
 ![Screenshot (51)](https://user-images.githubusercontent.com/105217864/176245609-cfa85f6c-b7c8-46c0-910e-89333671e735.png)
 
 
