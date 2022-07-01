@@ -82,14 +82,14 @@ Bill of materials for holding component unit
 
 Bill of materials for Indication Unit
 |Sl.no|Components name|Quantity|Cost|
-|-----|---------------|--------------|  |
-|1|Aurdino mega 2560|1|  |
-|2|Bread board|1|  |
-|3|piezo Buzzer|1|  |
-|4|transistor -NPN BC337|1|  |
-|5|Led strip|1|  |
-|6|N-channel MOSFET 60v 30mA|1|  |
-|7|Adapter 12v|1|  |
+|-----|---------------|--------------|---|
+|1|Aurdino mega 2560|1||
+|2|Bread board|1||
+|3|piezo Buzzer|1||
+|4|transistor -NPN BC337|1||
+|5|Led strip|1||
+|6|N-channel MOSFET 60v 30mA|1||
+|7|Adapter 12v|1||
 
 
 
