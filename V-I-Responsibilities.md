@@ -130,6 +130,8 @@ Step 5:stop
 
 ### 6.5 circuit diagram of whole model
 ![image](https://user-images.githubusercontent.com/105217864/176902717-a60b38c0-eb3e-41fd-9063-59bf6695d051.png)
+###6.6 Flow  chart of whole model
+![flow chart of full model](https://user-images.githubusercontent.com/105096736/176916091-d3ffde2b-4686-497d-8eaa-11aa429112ba.png)
 
 
 
