@@ -30,13 +30,12 @@ Final design
 ### circuit diagram for transport unit
 ![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
 ### circuit diagram of sensing unit
-![WhatsApp Image 2022-06-30 at 11 17 09 PM](https://user-images.githubusercontent.com/105217864/176855593-af350ec7-5af9-4778-ab92-d86f5badd8c8.jpeg)
-
-
+![Screenshot (52)](https://user-images.githubusercontent.com/105217864/176735973-1a3f8d55-e352-4750-889e-56e8907c2ba1.png)
 
 
 ##circuit diagram of holding unit of opener unit
-![circuit of stepper motor](https://user-images.githubusercontent.com/105096736/176248056-3a2fe609-0247-46e6-b9bd-ff81102f51e3.png)
+![servo motor](https://user-images.githubusercontent.com/105096736/176857893-cbf60dc6-ddba-43a0-91ff-1b0b04e69aae.png)
+
 ###  circuit diagram of indication unit                              
 ##turning on of led lights
 ![led lights blinking using push button cir screenshot](https://user-images.githubusercontent.com/105236397/176367120-c0bfbd81-db3c-4734-bbbf-cbf46bc79f3b.png)
