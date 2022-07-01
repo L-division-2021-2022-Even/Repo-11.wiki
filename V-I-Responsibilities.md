@@ -39,7 +39,8 @@ Final design
 ![servo motor](https://user-images.githubusercontent.com/105096736/176857893-cbf60dc6-ddba-43a0-91ff-1b0b04e69aae.png)
 
 ### circuit diagram of indication unit                              
-![indication cir](https://user-images.githubusercontent.com/105236397/176898475-5144ce86-9167-4bc6-ab01-19bd3ece8cf8.png)
+![indication unit cir dia](https://user-images.githubusercontent.com/105236397/176911397-37ef6a99-fdbe-4a64-9ffe-16628647d6a3.png)
+
 
 
 # 6.3 Flow chart
