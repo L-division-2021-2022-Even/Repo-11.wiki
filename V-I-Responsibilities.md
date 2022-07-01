@@ -17,8 +17,8 @@ indication unit
 ![Screenshot (249)](https://user-images.githubusercontent.com/105236397/176891762-39056d87-717a-463a-9aa0-0aee4e3f882e.png)
 
 
-Final design
-![WhatsApp Image 2022-06-28 at 11 33 31 PM](https://user-images.githubusercontent.com/105217864/176252882-3a7a8d7d-7652-44b5-abfa-2da888c6dcdf.jpeg)
+## Final design
+![image](https://user-images.githubusercontent.com/105125087/176938930-e429ddcc-c643-4444-a367-ecdad28df675.png)
 
 
 
@@ -29,7 +29,7 @@ Final design
 
 # 6.2 Circuit diagram
 ### circuit diagram for transport unit
-![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
+![image](https://user-images.githubusercontent.com/105125087/176938757-d402680b-9667-44f9-81cc-aa33f9d86066.png)
 ### circuit diagram of sensing unit
 ![WhatsApp Image 2022-06-30 at 11 17 09 PM](https://user-images.githubusercontent.com/105217864/176901656-35dbb255-c457-4f4d-b624-c57e60a4142d.jpeg)
 
