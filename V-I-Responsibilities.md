@@ -31,7 +31,8 @@ Final design
 ### circuit diagram for transport unit
 ![Copy of Arduino DC Motor](https://user-images.githubusercontent.com/105125087/175995673-07578c43-e11a-4d1d-ae12-f794fc3651e9.png)
 ### circuit diagram of sensing unit
-![Screenshot (52)](https://user-images.githubusercontent.com/105217864/176735973-1a3f8d55-e352-4750-889e-56e8907c2ba1.png)
+![WhatsApp Image 2022-06-30 at 11 17 09 PM](https://user-images.githubusercontent.com/105217864/176901656-35dbb255-c457-4f4d-b624-c57e60a4142d.jpeg)
+
 
 
 ##circuit diagram of holding unit of opener unit
@@ -82,14 +83,14 @@ Bill of materials for holding component unit
 
 Bill of materials for Indication Unit
 |Sl.no|Components name|Quantity|Cost|
-|-----|---------------|--------------|---|
-|1|Aurdino mega 2560|1||
-|2|Bread board|1||
-|3|piezo Buzzer|1||
-|4|transistor -NPN BC337|1||
-|5|Led strip|1||
-|6|N-channel MOSFET 60v 30mA|1||
-|7|Adapter 12v|1||
+|-----|---------------|--------------|  |
+|1|Aurdino mega 2560|1|  |
+|2|Bread board|1|  |
+|3|piezo Buzzer|1|  |
+|4|transistor -NPN BC337|1|  |
+|5|Led strip|1|  |
+|6|N-channel MOSFET 60v 30mA|1|  |
+|7|Adapter 12v|1|  |
 
 
 
