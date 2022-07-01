@@ -14,7 +14,6 @@ Sensing unit
 component holding unit
 ![funnel screenshot](https://user-images.githubusercontent.com/105096736/176247399-a46645d4-8860-453d-819c-e89136618b0a.png)
 indication unit
-![servo screenshot](https://user-images.githubusercontent.com/105236397/176396765-7c27c6e8-42c3-40e7-aed3-576d5de7ee3e.png)
 
 Final design
 ![WhatsApp Image 2022-06-28 at 11 33 31 PM](https://user-images.githubusercontent.com/105217864/176252882-3a7a8d7d-7652-44b5-abfa-2da888c6dcdf.jpeg)
@@ -39,8 +38,7 @@ Final design
 ###  circuit diagram of indication unit                              
 ##turning on of led lights
 ![led lights blinking using push button cir screenshot](https://user-images.githubusercontent.com/105236397/176367120-c0bfbd81-db3c-4734-bbbf-cbf46bc79f3b.png)
-##movement of servomotor with potentiometer
-![moving of servo motor with potentiometer cir sreenshot](https://user-images.githubusercontent.com/105236397/176367383-d54b0c5e-bc88-4889-8db5-50ad79216a06.png)
+
 
 
 # 6.3 Flow chart
