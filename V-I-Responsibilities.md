@@ -39,8 +39,7 @@ Final design
 ![servo motor](https://user-images.githubusercontent.com/105096736/176857893-cbf60dc6-ddba-43a0-91ff-1b0b04e69aae.png)
 
 ### circuit diagram of indication unit                              
-![indication unit cir dia](https://user-images.githubusercontent.com/105236397/176911397-37ef6a99-fdbe-4a64-9ffe-16628647d6a3.png)
-
+![indication cir](https://user-images.githubusercontent.com/105236397/176898475-5144ce86-9167-4bc6-ab01-19bd3ece8cf8.png)
 
 
 # 6.3 Flow chart
@@ -48,6 +47,9 @@ Final design
 ![image](https://user-images.githubusercontent.com/105125087/176746744-2d72510c-81fd-4c11-a362-9165ab78bdb8.png)
 Flow chart for sensing unit
 ![image](https://user-images.githubusercontent.com/105125087/176881183-d3f0f8fa-6f53-4292-a0f9-8d9b961a3788.png)
+### Flow chart of holding unit
+![holding unit flowchart](https://user-images.githubusercontent.com/105096736/176911592-27a28ad1-76d5-441d-902c-a704ef82df0e.png)
+
 
 # 6.4 Bill Of Materials
 Bill of materials of transport unit
