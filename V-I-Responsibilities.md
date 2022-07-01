@@ -78,7 +78,7 @@ Bill of materials for sensing unit
 Bill of materials for holding component unit
 |si.no|component name|quantity|cost|
 |-----|--------------|--------|----|
-|1| stepper motor |1|160||
+|1| servo motor |1|160||
 
 
 ### Algorithms
