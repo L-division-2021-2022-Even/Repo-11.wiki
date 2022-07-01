@@ -89,7 +89,7 @@ Bill of materials for holding component unit
 
 Bill of materials for Indication Unit
 |Sl.no|Components name|Quantity|Cost|
-|-----|---------------|--------------||
+|-----|---------------|--------------|--|
 |1|Aurdino mega 2560|1||
 |2|Bread board|1||
 |3|piezo Buzzer|1||
