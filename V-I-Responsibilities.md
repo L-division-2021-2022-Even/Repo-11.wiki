@@ -39,8 +39,7 @@ Final design
 
 ###  circuit diagram of indication unit                              
 ##turning on of led lights
-![led lights blinking using push button cir screenshot](https://user-images.githubusercontent.com/105236397/176367120-c0bfbd81-db3c-4734-bbbf-cbf46bc79f3b.png)
-
+![indication cir](https://user-images.githubusercontent.com/105236397/176898475-5144ce86-9167-4bc6-ab01-19bd3ece8cf8.png)
 
 
 # 6.3 Flow chart
@@ -81,6 +80,18 @@ Bill of materials for holding component unit
 |si.no|component name|quantity|cost|
 |-----|--------------|--------|----|
 |1| servo motor |1|160||
+
+Bill of materials for Indication Unit
+|Sl.no|Components name|Quantity|Cost|
+|-----|---------------|--------------|
+|1|Aurdino mega 2560|1|
+|2|Bread board|1|
+|3|piezo Buzzer|1|
+|4|transistor -NPN BC337|1|
+|5|Led strip|1|
+|6|N-channel MOSFET 60v 30mA|1|
+|7|Adapter 12v|1|
+
 
 
 ### Algorithms
