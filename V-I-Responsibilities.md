@@ -46,6 +46,8 @@ Final design
 # 6.3 Flow chart
 ### Flow chart for transport unit 
 ![image](https://user-images.githubusercontent.com/105125087/176746744-2d72510c-81fd-4c11-a362-9165ab78bdb8.png)
+Flow chart for sensing unit
+![image](https://user-images.githubusercontent.com/105125087/176881183-d3f0f8fa-6f53-4292-a0f9-8d9b961a3788.png)
 
 # 6.4 Bill Of Materials
 Bill of materials of transport unit
