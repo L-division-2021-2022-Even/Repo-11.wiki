@@ -14,6 +14,8 @@ Sensing unit
 component holding unit
 ![funnel screenshot](https://user-images.githubusercontent.com/105096736/176247399-a46645d4-8860-453d-819c-e89136618b0a.png)
 indication unit
+![Screenshot (249)](https://user-images.githubusercontent.com/105236397/176891762-39056d87-717a-463a-9aa0-0aee4e3f882e.png)
+
 
 Final design
 ![WhatsApp Image 2022-06-28 at 11 33 31 PM](https://user-images.githubusercontent.com/105217864/176252882-3a7a8d7d-7652-44b5-abfa-2da888c6dcdf.jpeg)
