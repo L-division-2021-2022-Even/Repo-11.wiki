@@ -114,7 +114,14 @@ Step 4:wait for the next thing to come inn
 Step 5:stop
 After:the work of execution unit starts
 
-
+For Indication unit
+Before: Work of sensing unit
+Step 1: start
+Step 2:Receive the command from the sensing unit about the color of the material
+step 3:if color of the material is red then red color LED will be turned on
+       else if color of the material is green then green color LED will be turned on
+Step 4:Beep sound will be produced
+Step 5:stop
 
 ### 6.5 circuit diagram of whole model
 ![image](https://user-images.githubusercontent.com/105217864/176902717-a60b38c0-eb3e-41fd-9063-59bf6695d051.png)
