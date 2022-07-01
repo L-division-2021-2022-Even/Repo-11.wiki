@@ -117,6 +117,7 @@ After:the work of execution unit starts
 
 
 ### 6.5 circuit diagram of whole model
-![Screenshot (51)](https://user-images.githubusercontent.com/105217864/176245609-cfa85f6c-b7c8-46c0-910e-89333671e735.png)
+![image](https://user-images.githubusercontent.com/105217864/176902717-a60b38c0-eb3e-41fd-9063-59bf6695d051.png)
+
 
 
