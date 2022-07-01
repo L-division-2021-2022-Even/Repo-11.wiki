@@ -39,7 +39,7 @@ Final design
 ![servo motor](https://user-images.githubusercontent.com/105096736/176857893-cbf60dc6-ddba-43a0-91ff-1b0b04e69aae.png)
 
 ### circuit diagram of indication unit                              
-![indication cir](https://user-images.githubusercontent.com/105236397/176898475-5144ce86-9167-4bc6-ab01-19bd3ece8cf8.png)
+![indication unit cir dia](https://user-images.githubusercontent.com/105236397/176912472-3f33dea2-4aec-4d96-b346-138cb844bc30.png)
 
 
 # 6.3 Flow chart
@@ -87,13 +87,15 @@ Bill of materials for holding component unit
 Bill of materials for Indication Unit
 |Sl.no|Components name|Quantity|Cost|
 |-----|---------------|--------------|  |
-|1|Aurdino mega 2560|1|  |
-|2|Bread board|1|  |
-|3|piezo Buzzer|1|  |
-|4|transistor -NPN BC337|1|  |
-|5|Led strip|1|  |
-|6|N-channel MOSFET 60v 30mA|1|  |
-|7|Adapter 12v|1|  |
+|1|Aurdino mega 2560|1||
+|2|Bread board|1||
+|3|piezo Buzzer|1||
+|4|transistor -NPN BC337|1||
+|5|LED(red and green)|1 each||
+|6|N-channel MOSFET 60v 30mA|1||
+|7|Adapter 12v|1||
+|8|IR sensor|1||
+|9|resistor|3||
 
 
 
