@@ -35,7 +35,7 @@ indication unit
 
 
 
-##circuit diagram of holding unit of opener unit
+## circuit diagram of holding unit of opener unit
 ![servo motor](https://user-images.githubusercontent.com/105096736/176857893-cbf60dc6-ddba-43a0-91ff-1b0b04e69aae.png)
 
 ### circuit diagram of indication unit                              
