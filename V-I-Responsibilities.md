@@ -131,8 +131,9 @@ step 3:if color of the material is red then red color LED will be turned on
 Step 4:Beep sound will be produced
 Step 5:stop
 
-### 6.5 circuit diagram of whole model
-![image](https://user-images.githubusercontent.com/105217864/176902717-a60b38c0-eb3e-41fd-9063-59bf6695d051.png)
+### 6.5 circuit diagram of whole model                  
+![whole model cir](https://user-images.githubusercontent.com/105236397/176989656-065e106f-41ca-4520-b186-0ae09c94eeb5.png)
+     
 ### 6.6 Flow  chart of whole model
 ![flow chart of full model](https://user-images.githubusercontent.com/105096736/176916091-d3ffde2b-4686-497d-8eaa-11aa429112ba.png)
 
