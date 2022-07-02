@@ -92,13 +92,15 @@ Bill of materials for Indication Unit
 |-----|---------------|--------------|--|
 |1|Aurdino mega 2560|1||
 |2|Bread board|1||
-|3|piezo Buzzer|1||
-|4|transistor -NPN BC337|1||
-|5|LED(red and green)|1 each||
+|3|Piezo Buzzer|1||
+|4|Transistor -NPN BC337|1||
+|5|LED(Red and Green)|1 each||
 |6|N-channel MOSFET 60v 30mA|1||
 |7|Adapter 12v|1||
 |8|IR sensor|1||
-|9|resistor|3||
+|9|Resistor (1k ohm)|1||
+|10|Resistor (220 ohm)|1||
+|11|Resistor (330 ohm)|1||
 
 
 
