@@ -76,8 +76,8 @@ Bill of materials of transport unit
 Bill of materials for sensing unit
 |sl.no|component name|quantity|cost|
 |-----|--------------|--------|----|
-|1|Acrylic sheet 5*2*0.2(inch)|1||
-|2|acrylic sheet 1*2*4(inch)|2||
+|1|Acrylic sheet 5*2*0.2(mm)|1||
+|2|acrylic sheet 1*2*4(mm)|2||
 |3|nut and bolt 1 inch|4||
 |4|photo electric sensor|1||
 |5|Aurdino mega2560|1||
